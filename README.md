@@ -38,7 +38,7 @@ If you are interested in being the next GSoC developer for IntelOwl, join the [H
 
 This is also the place where the majority of the development discussion happens, so feel free to join, have a look and ask questions about the project.
 
-Please remember to read and follow the [IntelOwl contributing guidelines rules](https://intelowl.readthedocs.io/en/latest/Contribute.html) before doing any kind of contribution.
+Please remember to read and follow the [IntelOwl contributing guidelines rules](https://intelowlproject.github.io/docs/IntelOwl/contribute/) before doing any kind of contribution.
 
 ### GSoC Application process
 
